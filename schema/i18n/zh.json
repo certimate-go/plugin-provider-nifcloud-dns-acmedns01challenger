@@ -1,0 +1,7 @@
+{
+  "plugin.nifcloud-dns.name": "NIFCloud",
+  "plugin.nifcloud-dns.description": "通过 NIFCloud 完成 ACME DNS-01 验证。",
+  "plugin.nifcloud-dns.access.accessKeyId": "访问 密钥 ID",
+  "plugin.nifcloud-dns.access.secretAccessKey": "密钥 访问 密钥",
+  "plugin.nifcloud-dns.config.httpTimeout": "HTTP 超时"
+}

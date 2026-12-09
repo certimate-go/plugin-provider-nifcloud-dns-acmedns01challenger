@@ -1,0 +1,7 @@
+{
+  "plugin.nifcloud-dns.name": "NIFCloud",
+  "plugin.nifcloud-dns.description": "ACME DNS-01 via NIFCloud.",
+  "plugin.nifcloud-dns.access.accessKeyId": "Access key",
+  "plugin.nifcloud-dns.access.secretAccessKey": "Secret access key",
+  "plugin.nifcloud-dns.config.httpTimeout": "API request timeout in seconds"
+}

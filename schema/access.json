@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "nifcloud-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "accessKeyId",
+        "valueType": "text",
+        "labelKey": "plugin.nifcloud-dns.access.accessKeyId",
+        "required": true
+      },
+      {
+        "name": "secretAccessKey",
+        "valueType": "secret",
+        "labelKey": "plugin.nifcloud-dns.access.secretAccessKey",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

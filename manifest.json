@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "nifcloud-dns",
+  "access_provider_type": "nifcloud-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "nifcloud-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.nifcloud-dns.name",
+  "description": "ACME DNS-01 via NIFCloud."
+}
